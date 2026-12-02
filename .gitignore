@@ -63,3 +63,6 @@ app.*.map.json
 /test_female.mp3
 /test_voice.mp3
 /tts_response.tmp
+
+/android/gradle/wrapper/gradle-wrapper.properties.bak
+/android/settings.gradle.kts.bak
