@@ -46,3 +46,20 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+# Private configuration and signing files
+.env
+.env.*
+!.env.example
+/android/key.properties
+/android/local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+/lib/main_backup.dart
+/lib/main_backup_before_routing.dart
+/persian.txt
+/test_female.mp3
+/test_voice.mp3
+/tts_response.tmp
